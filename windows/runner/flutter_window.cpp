@@ -1,5 +1,8 @@
 #include "flutter_window.h"
 
+#include <windows.h>
+#include <mmsystem.h>
+
 #include <optional>
 
 #include "flutter/generated_plugin_registrant.h"
@@ -25,6 +28,25 @@ bool FlutterWindow::OnCreate() {
     return false;
   }
   RegisterPlugins(flutter_controller_->engine());
+  stage_alarm_channel_ =
+      std::make_unique<flutter::MethodChannel<flutter::EncodableValue>>(
+          flutter_controller_->engine()->messenger(), "poker_bank/stage_alarm",
+          &flutter::StandardMethodCodec::GetInstance());
+  stage_alarm_channel_->SetMethodCallHandler(
+      [](const flutter::MethodCall<flutter::EncodableValue>& call,
+         std::unique_ptr<flutter::MethodResult<flutter::EncodableValue>>
+             result) {
+        if (call.method_name() == "showNow" || call.method_name() == "initialize" ||
+            call.method_name() == "schedule" || call.method_name() == "cancel") {
+          if (call.method_name() == "showNow") {
+            PlaySound(L"SystemNotification", nullptr, SND_ALIAS | SND_ASYNC);
+            MessageBeep(MB_ICONEXCLAMATION);
+          }
+          result->Success();
+          return;
+        }
+        result->NotImplemented();
+      });
   SetChildContent(flutter_controller_->view()->GetNativeWindow());
 
   flutter_controller_->engine()->SetNextFrameCallback([&]() {

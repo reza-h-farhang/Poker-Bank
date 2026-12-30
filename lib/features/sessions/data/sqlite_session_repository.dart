@@ -2,6 +2,7 @@ import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 
 import '../../../core/money/currency.dart';
 import '../../../core/money/money.dart';
+import '../../../core/utils/app_datetime.dart';
 import '../domain/poker_session.dart';
 import '../domain/session_status.dart';
 import 'session_repository.dart';
@@ -69,8 +70,8 @@ PokerSession sessionFromRow(Map<String, Object?> row) {
     feeMax: row['fee_max'] as int? ?? 0,
     stopWhenFunded: (row['stop_when_funded'] as int? ?? 1) == 1,
     currentStageId: row['current_stage_id'] as String?,
-    createdAt: DateTime.parse(row['created_at']! as String),
-    updatedAt: DateTime.parse(row['updated_at']! as String),
+    createdAt: parseStoredUtc(row['created_at']! as String),
+    updatedAt: parseStoredUtc(row['updated_at']! as String),
     revision: row['revision']! as int,
   );
 }

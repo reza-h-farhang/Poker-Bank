@@ -67,6 +67,14 @@ final sessionSnapshotProvider = FutureProvider.family<SessionSnapshot, String>((
   return ref.watch(bankServiceProvider).load(sessionId);
 });
 
+final sessionSnapshotsProvider = FutureProvider<List<SessionSnapshot>>((
+  ref,
+) async {
+  final sessions = await ref.watch(sessionsProvider.future);
+  final bank = ref.watch(bankServiceProvider);
+  return [for (final session in sessions) await bank.load(session.id)];
+});
+
 final settingsProvider = NotifierProvider<SettingsNotifier, AppSettings>(
   SettingsNotifier.new,
 );
@@ -116,7 +124,6 @@ void initializeSqlite() {
 void invalidateBank(WidgetRef ref, [String? sessionId]) {
   ref.invalidate(sessionsProvider);
   ref.invalidate(playersProvider);
-  if (sessionId != null) {
-    ref.invalidate(sessionSnapshotProvider(sessionId));
-  }
+  ref.invalidate(sessionSnapshotsProvider);
+  ref.invalidate(sessionSnapshotProvider);
 }

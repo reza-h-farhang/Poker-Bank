@@ -655,6 +655,582 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'The action could not be completed.'**
   String get errorGeneric;
+
+  /// No description provided for @editPlayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit player'**
+  String get editPlayer;
+
+  /// No description provided for @selectPlayers.
+  ///
+  /// In en, this message translates to:
+  /// **'Select players'**
+  String get selectPlayers;
+
+  /// No description provided for @selectPlayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Select player'**
+  String get selectPlayer;
+
+  /// No description provided for @newPlayer.
+  ///
+  /// In en, this message translates to:
+  /// **'New player'**
+  String get newPlayer;
+
+  /// No description provided for @boxOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'Box owner'**
+  String get boxOwner;
+
+  /// No description provided for @unassigned.
+  ///
+  /// In en, this message translates to:
+  /// **'Unassigned'**
+  String get unassigned;
+
+  /// No description provided for @gameType.
+  ///
+  /// In en, this message translates to:
+  /// **'Game type'**
+  String get gameType;
+
+  /// No description provided for @limitType.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit type'**
+  String get limitType;
+
+  /// No description provided for @stageValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Limit value'**
+  String get stageValue;
+
+  /// No description provided for @minutes.
+  ///
+  /// In en, this message translates to:
+  /// **'Minutes'**
+  String get minutes;
+
+  /// No description provided for @startStage.
+  ///
+  /// In en, this message translates to:
+  /// **'Start stage'**
+  String get startStage;
+
+  /// No description provided for @stageRunning.
+  ///
+  /// In en, this message translates to:
+  /// **'Stage running'**
+  String get stageRunning;
+
+  /// No description provided for @stageTimeUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Stage time is up'**
+  String get stageTimeUp;
+
+  /// No description provided for @stageTimeUpBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The duration for this stage has ended. Mark it complete when play is finished.'**
+  String get stageTimeUpBody;
+
+  /// No description provided for @remainingTime.
+  ///
+  /// In en, this message translates to:
+  /// **'Time left'**
+  String get remainingTime;
+
+  /// No description provided for @nextStage.
+  ///
+  /// In en, this message translates to:
+  /// **'Next stage'**
+  String get nextStage;
+
+  /// No description provided for @finishGame.
+  ///
+  /// In en, this message translates to:
+  /// **'Finish game'**
+  String get finishGame;
+
+  /// No description provided for @playerSetup.
+  ///
+  /// In en, this message translates to:
+  /// **'Player setup'**
+  String get playerSetup;
+
+  /// No description provided for @correctAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct amount'**
+  String get correctAmount;
+
+  /// No description provided for @addTopUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Add buy-in / top-up'**
+  String get addTopUp;
+
+  /// No description provided for @removeFromSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from session'**
+  String get removeFromSession;
+
+  /// No description provided for @noStages.
+  ///
+  /// In en, this message translates to:
+  /// **'No stages yet.'**
+  String get noStages;
+
+  /// No description provided for @assignWholeBox.
+  ///
+  /// In en, this message translates to:
+  /// **'Assign whole box'**
+  String get assignWholeBox;
+
+  /// No description provided for @splitAmongPlayers.
+  ///
+  /// In en, this message translates to:
+  /// **'Split among players'**
+  String get splitAmongPlayers;
+
+  /// No description provided for @quickAmounts.
+  ///
+  /// In en, this message translates to:
+  /// **'Quick amounts'**
+  String get quickAmounts;
+
+  /// No description provided for @currentStage.
+  ///
+  /// In en, this message translates to:
+  /// **'Current stage'**
+  String get currentStage;
+
+  /// No description provided for @stageNotStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Not started'**
+  String get stageNotStarted;
+
+  /// No description provided for @editStage.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit stage'**
+  String get editStage;
+
+  /// No description provided for @removeStage.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove stage'**
+  String get removeStage;
+
+  /// No description provided for @allStagesComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'All stages are complete.'**
+  String get allStagesComplete;
+
+  /// No description provided for @addExistingPlayer.
+  ///
+  /// In en, this message translates to:
+  /// **'Add existing player'**
+  String get addExistingPlayer;
+
+  /// No description provided for @noAvailablePlayers.
+  ///
+  /// In en, this message translates to:
+  /// **'No remaining player profiles.'**
+  String get noAvailablePlayers;
+
+  /// No description provided for @createProfilesFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Add player profiles first, then select them for this session.'**
+  String get createProfilesFirst;
+
+  /// No description provided for @transactions.
+  ///
+  /// In en, this message translates to:
+  /// **'Transactions'**
+  String get transactions;
+
+  /// No description provided for @tableResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Table result'**
+  String get tableResult;
+
+  /// No description provided for @fromBox.
+  ///
+  /// In en, this message translates to:
+  /// **'From {box}'**
+  String fromBox(String box);
+
+  /// No description provided for @settlementNet.
+  ///
+  /// In en, this message translates to:
+  /// **'Settlement net'**
+  String get settlementNet;
+
+  /// No description provided for @cashOutTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash-out'**
+  String get cashOutTotal;
+
+  /// No description provided for @stageAlarmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Time is up for this stage.'**
+  String get stageAlarmBody;
+
+  /// No description provided for @hello.
+  ///
+  /// In en, this message translates to:
+  /// **'Hello'**
+  String get hello;
+
+  /// No description provided for @helloSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage your poker sessions easily'**
+  String get helloSubtitle;
+
+  /// No description provided for @viewSession.
+  ///
+  /// In en, this message translates to:
+  /// **'View Session'**
+  String get viewSession;
+
+  /// No description provided for @recentSessions.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent Sessions'**
+  String get recentSessions;
+
+  /// No description provided for @seeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'See All'**
+  String get seeAll;
+
+  /// No description provided for @activeSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Session'**
+  String get activeSession;
+
+  /// No description provided for @totalPot.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Pot'**
+  String get totalPot;
+
+  /// No description provided for @houseCollected.
+  ///
+  /// In en, this message translates to:
+  /// **'House Collected'**
+  String get houseCollected;
+
+  /// No description provided for @startedAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Started'**
+  String get startedAt;
+
+  /// No description provided for @sessionInfo.
+  ///
+  /// In en, this message translates to:
+  /// **'Session Info'**
+  String get sessionInfo;
+
+  /// No description provided for @minimumBuyIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Minimum buy-in: {amount}'**
+  String minimumBuyIn(String amount);
+
+  /// No description provided for @gameStructure.
+  ///
+  /// In en, this message translates to:
+  /// **'Game Structure'**
+  String get gameStructure;
+
+  /// No description provided for @expenseBoxes.
+  ///
+  /// In en, this message translates to:
+  /// **'Expense Boxes'**
+  String get expenseBoxes;
+
+  /// No description provided for @edit.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit'**
+  String get edit;
+
+  /// No description provided for @createSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Create Session'**
+  String get createSession;
+
+  /// No description provided for @tabActivity.
+  ///
+  /// In en, this message translates to:
+  /// **'Activity'**
+  String get tabActivity;
+
+  /// No description provided for @topUp.
+  ///
+  /// In en, this message translates to:
+  /// **'Top-Up'**
+  String get topUp;
+
+  /// No description provided for @collectExpenses.
+  ///
+  /// In en, this message translates to:
+  /// **'Collect Expenses'**
+  String get collectExpenses;
+
+  /// No description provided for @totalTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Target'**
+  String get totalTarget;
+
+  /// No description provided for @registerCollection.
+  ///
+  /// In en, this message translates to:
+  /// **'Register New Collection'**
+  String get registerCollection;
+
+  /// No description provided for @enterReceivedAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter the received amount'**
+  String get enterReceivedAmount;
+
+  /// No description provided for @add.
+  ///
+  /// In en, this message translates to:
+  /// **'Add'**
+  String get add;
+
+  /// No description provided for @settlement.
+  ///
+  /// In en, this message translates to:
+  /// **'Settlement'**
+  String get settlement;
+
+  /// No description provided for @playerCashOuts.
+  ///
+  /// In en, this message translates to:
+  /// **'Player Cash-Outs'**
+  String get playerCashOuts;
+
+  /// No description provided for @expenseAllocation.
+  ///
+  /// In en, this message translates to:
+  /// **'Expense Allocation'**
+  String get expenseAllocation;
+
+  /// No description provided for @balancesBalanced.
+  ///
+  /// In en, this message translates to:
+  /// **'All balances are balanced!'**
+  String get balancesBalanced;
+
+  /// No description provided for @balancesTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Total: {amount}'**
+  String balancesTotal(String amount);
+
+  /// No description provided for @finalizeSettlement.
+  ///
+  /// In en, this message translates to:
+  /// **'Finalize Settlement'**
+  String get finalizeSettlement;
+
+  /// No description provided for @sessionDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Session Details'**
+  String get sessionDetails;
+
+  /// No description provided for @activityTimeline.
+  ///
+  /// In en, this message translates to:
+  /// **'Activity Timeline'**
+  String get activityTimeline;
+
+  /// No description provided for @exportReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Export Report'**
+  String get exportReport;
+
+  /// No description provided for @totalBuyIns.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Buy-ins'**
+  String get totalBuyIns;
+
+  /// No description provided for @expenses.
+  ///
+  /// In en, this message translates to:
+  /// **'Expenses'**
+  String get expenses;
+
+  /// No description provided for @netResult.
+  ///
+  /// In en, this message translates to:
+  /// **'Net Result'**
+  String get netResult;
+
+  /// No description provided for @sessionStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Session started'**
+  String get sessionStarted;
+
+  /// No description provided for @sessionSettledEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Session settled'**
+  String get sessionSettledEvent;
+
+  /// No description provided for @sessionCreatedEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Session created'**
+  String get sessionCreatedEvent;
+
+  /// No description provided for @playerJoined.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} joined ({amount})'**
+  String playerJoined(String name, String amount);
+
+  /// No description provided for @playerToppedUp.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} topped up ({amount})'**
+  String playerToppedUp(String name, String amount);
+
+  /// No description provided for @playerCashedOut.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} cashed out ({amount})'**
+  String playerCashedOut(String name, String amount);
+
+  /// No description provided for @collectedExpensesEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Collected {amount} (Expenses)'**
+  String collectedExpensesEvent(String amount);
+
+  /// No description provided for @coverageEvent.
+  ///
+  /// In en, this message translates to:
+  /// **'Coverage {amount}'**
+  String coverageEvent(String amount);
+
+  /// No description provided for @collectionPolicy.
+  ///
+  /// In en, this message translates to:
+  /// **'Collection policy'**
+  String get collectionPolicy;
+
+  /// No description provided for @selectBox.
+  ///
+  /// In en, this message translates to:
+  /// **'Select an expense box'**
+  String get selectBox;
+
+  /// No description provided for @editTarget.
+  ///
+  /// In en, this message translates to:
+  /// **'Edit target'**
+  String get editTarget;
+
+  /// No description provided for @coverage.
+  ///
+  /// In en, this message translates to:
+  /// **'Coverage'**
+  String get coverage;
+
+  /// No description provided for @funded.
+  ///
+  /// In en, this message translates to:
+  /// **'Funded'**
+  String get funded;
+
+  /// No description provided for @playersMissingCashOut.
+  ///
+  /// In en, this message translates to:
+  /// **'Cash-out is missing for one or more players.'**
+  String get playersMissingCashOut;
+
+  /// No description provided for @tableResidual.
+  ///
+  /// In en, this message translates to:
+  /// **'Table residual'**
+  String get tableResidual;
+
+  /// No description provided for @unallocated.
+  ///
+  /// In en, this message translates to:
+  /// **'Unallocated'**
+  String get unallocated;
+
+  /// No description provided for @reviewSession.
+  ///
+  /// In en, this message translates to:
+  /// **'Review session'**
+  String get reviewSession;
+
+  /// No description provided for @openMenu.
+  ///
+  /// In en, this message translates to:
+  /// **'Session actions'**
+  String get openMenu;
+
+  /// No description provided for @endsAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Ends at {time}'**
+  String endsAt(String time);
+
+  /// No description provided for @noActiveSession.
+  ///
+  /// In en, this message translates to:
+  /// **'No active session.'**
+  String get noActiveSession;
+
+  /// No description provided for @selectPlayerFirst.
+  ///
+  /// In en, this message translates to:
+  /// **'Select a player first.'**
+  String get selectPlayerFirst;
+
+  /// No description provided for @overrideCollection.
+  ///
+  /// In en, this message translates to:
+  /// **'Amount exceeds the remaining target. Confirm override?'**
+  String get overrideCollection;
+
+  /// No description provided for @allocationPercents.
+  ///
+  /// In en, this message translates to:
+  /// **'{names}'**
+  String allocationPercents(String names);
 }
 
 class _AppLocalizationsDelegate

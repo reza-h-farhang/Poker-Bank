@@ -118,6 +118,40 @@ void main() {
       allocations: const [],
     );
     expect(totals.single.status, PlayerResultStatus.even);
+    expect(totals.single.tableStatus, PlayerResultStatus.even);
+  });
+
+  test('table status stays even when a box credit is added', () {
+    final totals = Accounting.playerTotals(
+      players: [players.first],
+      ledger: [
+        entry(
+          id: '1',
+          category: LedgerCategory.initialBuyIn,
+          amount: 500000,
+          playerId: 'a',
+        ),
+        entry(
+          id: '2',
+          category: LedgerCategory.cashOut,
+          amount: 500000,
+          playerId: 'a',
+        ),
+      ],
+      allocations: [
+        ExpenseAllocation(
+          id: 'al',
+          sessionId: 's',
+          boxId: 'box',
+          playerId: 'a',
+          amount: const Money(200000),
+          createdAt: now,
+        ),
+      ],
+    );
+    expect(totals.single.tableNet.amount, 0);
+    expect(totals.single.tableStatus, PlayerResultStatus.even);
+    expect(totals.single.net.amount, 200000);
   });
 
   test('reversed buy-in is excluded from totals', () {

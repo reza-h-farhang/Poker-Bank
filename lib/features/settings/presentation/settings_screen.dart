@@ -8,6 +8,7 @@ import 'package:share_plus/share_plus.dart';
 
 import '../../../app/providers.dart';
 import '../../../core/localization/generated/app_localizations.dart';
+import '../../../shared/app_widgets.dart';
 import '../../../shared/ui.dart';
 import '../domain/app_settings.dart';
 
@@ -24,48 +25,58 @@ class SettingsScreen extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text(l10n.languageLabel),
-          SegmentedButton<AppLanguage>(
-            segments: [
-              ButtonSegment(
-                value: AppLanguage.system,
-                label: Text(l10n.languageSystem),
-              ),
-              ButtonSegment(
-                value: AppLanguage.english,
-                label: Text(l10n.languageEnglish),
-              ),
-              ButtonSegment(
-                value: AppLanguage.persian,
-                label: Text(l10n.languagePersian),
-              ),
-            ],
-            selected: {settings.language},
-            onSelectionChanged: (value) {
-              ref.read(settingsProvider.notifier).setLanguage(value.single);
-            },
-          ),
-          const SizedBox(height: 16),
-          Text(l10n.themeLabel),
-          SegmentedButton<AppThemePreference>(
-            segments: [
-              ButtonSegment(
-                value: AppThemePreference.system,
-                label: Text(l10n.themeSystem),
-              ),
-              ButtonSegment(
-                value: AppThemePreference.light,
-                label: Text(l10n.themeLight),
-              ),
-              ButtonSegment(
-                value: AppThemePreference.dark,
-                label: Text(l10n.themeDark),
-              ),
-            ],
-            selected: {settings.theme},
-            onSelectionChanged: (value) {
-              ref.read(settingsProvider.notifier).setTheme(value.single);
-            },
+          AppListCard(
+            padding: const EdgeInsets.all(16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                SectionLabel(l10n.languageLabel, icon: Icons.language),
+                SegmentedButton<AppLanguage>(
+                  segments: [
+                    ButtonSegment(
+                      value: AppLanguage.system,
+                      label: Text(l10n.languageSystem),
+                    ),
+                    ButtonSegment(
+                      value: AppLanguage.english,
+                      label: Text(l10n.languageEnglish),
+                    ),
+                    ButtonSegment(
+                      value: AppLanguage.persian,
+                      label: Text(l10n.languagePersian),
+                    ),
+                  ],
+                  selected: {settings.language},
+                  onSelectionChanged: (value) {
+                    ref
+                        .read(settingsProvider.notifier)
+                        .setLanguage(value.single);
+                  },
+                ),
+                const SizedBox(height: 16),
+                SectionLabel(l10n.themeLabel, icon: Icons.contrast),
+                SegmentedButton<AppThemePreference>(
+                  segments: [
+                    ButtonSegment(
+                      value: AppThemePreference.system,
+                      label: Text(l10n.themeSystem),
+                    ),
+                    ButtonSegment(
+                      value: AppThemePreference.light,
+                      label: Text(l10n.themeLight),
+                    ),
+                    ButtonSegment(
+                      value: AppThemePreference.dark,
+                      label: Text(l10n.themeDark),
+                    ),
+                  ],
+                  selected: {settings.theme},
+                  onSelectionChanged: (value) {
+                    ref.read(settingsProvider.notifier).setTheme(value.single);
+                  },
+                ),
+              ],
+            ),
           ),
           const SizedBox(height: 24),
           FutureBuilder<int>(

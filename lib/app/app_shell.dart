@@ -18,15 +18,17 @@ class AppShell extends ConsumerStatefulWidget {
 class _AppShellState extends ConsumerState<AppShell> {
   int _index = 0;
 
+  void goTo(int index) => setState(() => _index = index);
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final settings = ref.watch(settingsProvider);
-    final pages = const [
-      HomeScreen(),
-      SessionsScreen(),
-      PlayersScreen(),
-      SettingsScreen(),
+    final pages = [
+      HomeScreen(onSeeAll: () => goTo(1), onOpenSettings: () => goTo(3)),
+      const SessionsScreen(),
+      const PlayersScreen(),
+      const SettingsScreen(),
     ];
     return Stack(
       children: [
@@ -34,22 +36,25 @@ class _AppShellState extends ConsumerState<AppShell> {
           body: pages[_index],
           bottomNavigationBar: NavigationBar(
             selectedIndex: _index,
-            onDestinationSelected: (value) => setState(() => _index = value),
+            onDestinationSelected: goTo,
             destinations: [
               NavigationDestination(
                 icon: const Icon(Icons.home_outlined),
+                selectedIcon: const Icon(Icons.home),
                 label: l10n.navHome,
               ),
               NavigationDestination(
-                icon: const Icon(Icons.view_list_outlined),
+                icon: const Icon(Icons.history),
                 label: l10n.navSessions,
               ),
               NavigationDestination(
                 icon: const Icon(Icons.people_outline),
+                selectedIcon: const Icon(Icons.people),
                 label: l10n.navPlayers,
               ),
               NavigationDestination(
                 icon: const Icon(Icons.settings_outlined),
+                selectedIcon: const Icon(Icons.settings),
                 label: l10n.navSettings,
               ),
             ],

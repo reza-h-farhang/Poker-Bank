@@ -290,4 +290,315 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get errorGeneric => 'انجام این کار ممکن نشد.';
+
+  @override
+  String get editPlayer => 'ویرایش بازیکن';
+
+  @override
+  String get selectPlayers => 'انتخاب بازیکنان';
+
+  @override
+  String get selectPlayer => 'انتخاب بازیکن';
+
+  @override
+  String get newPlayer => 'بازیکن جدید';
+
+  @override
+  String get boxOwner => 'مالک صندوق';
+
+  @override
+  String get unassigned => 'تعیین‌نشده';
+
+  @override
+  String get gameType => 'نوع بازی';
+
+  @override
+  String get limitType => 'نوع محدودیت';
+
+  @override
+  String get stageValue => 'مقدار محدودیت';
+
+  @override
+  String get minutes => 'دقیقه';
+
+  @override
+  String get startStage => 'شروع مرحله';
+
+  @override
+  String get stageRunning => 'مرحله در حال اجرا';
+
+  @override
+  String get stageTimeUp => 'زمان مرحله تمام شد';
+
+  @override
+  String get stageTimeUpBody =>
+      'مدت این مرحله به پایان رسید. پس از اتمام بازی، آن را کامل علامت بزنید.';
+
+  @override
+  String get remainingTime => 'زمان باقی‌مانده';
+
+  @override
+  String get nextStage => 'مرحله بعد';
+
+  @override
+  String get finishGame => 'پایان بازی';
+
+  @override
+  String get playerSetup => 'تنظیم بازیکن';
+
+  @override
+  String get correctAmount => 'اصلاح مبلغ';
+
+  @override
+  String get addTopUp => 'افزودن بای‌این / افزایش';
+
+  @override
+  String get removeFromSession => 'حذف از نشست';
+
+  @override
+  String get noStages => 'هنوز مرحله‌ای ثبت نشده است.';
+
+  @override
+  String get assignWholeBox => 'تخصیص کل صندوق';
+
+  @override
+  String get splitAmongPlayers => 'تقسیم بین بازیکنان';
+
+  @override
+  String get quickAmounts => 'مبالغ سریع';
+
+  @override
+  String get currentStage => 'مرحله فعلی';
+
+  @override
+  String get stageNotStarted => 'شروع نشده';
+
+  @override
+  String get editStage => 'ویرایش مرحله';
+
+  @override
+  String get removeStage => 'حذف مرحله';
+
+  @override
+  String get allStagesComplete => 'همه مراحل تمام شده‌اند.';
+
+  @override
+  String get addExistingPlayer => 'افزودن بازیکن موجود';
+
+  @override
+  String get noAvailablePlayers => 'پروفایل بازیکن باقی‌مانده‌ای نیست.';
+
+  @override
+  String get createProfilesFirst =>
+      'ابتدا پروفایل بازیکن بسازید، بعد آن‌ها را برای این نشست انتخاب کنید.';
+
+  @override
+  String get transactions => 'تراکنش‌ها';
+
+  @override
+  String get tableResult => 'نتیجه میز';
+
+  @override
+  String fromBox(String box) {
+    return 'از صندوق $box';
+  }
+
+  @override
+  String get settlementNet => 'خالص تسویه';
+
+  @override
+  String get cashOutTotal => 'تسویه';
+
+  @override
+  String get stageAlarmBody => 'زمان این مرحله تمام شد.';
+
+  @override
+  String get hello => 'سلام';
+
+  @override
+  String get helloSubtitle => 'نشست‌های پوکر را به‌سادگی مدیریت کنید';
+
+  @override
+  String get viewSession => 'مشاهده نشست';
+
+  @override
+  String get recentSessions => 'نشست‌های اخیر';
+
+  @override
+  String get seeAll => 'همه';
+
+  @override
+  String get activeSession => 'نشست فعال';
+
+  @override
+  String get totalPot => 'مجموع میز';
+
+  @override
+  String get houseCollected => 'دریافت خانه';
+
+  @override
+  String get startedAt => 'شروع';
+
+  @override
+  String get sessionInfo => 'اطلاعات نشست';
+
+  @override
+  String minimumBuyIn(String amount) {
+    return 'حداقل بای‌این: $amount';
+  }
+
+  @override
+  String get gameStructure => 'ساختار بازی';
+
+  @override
+  String get expenseBoxes => 'صندوق‌های هزینه';
+
+  @override
+  String get edit => 'ویرایش';
+
+  @override
+  String get createSession => 'ایجاد نشست';
+
+  @override
+  String get tabActivity => 'فعالیت';
+
+  @override
+  String get topUp => 'افزایش';
+
+  @override
+  String get collectExpenses => 'دریافت هزینه‌ها';
+
+  @override
+  String get totalTarget => 'هدف کل';
+
+  @override
+  String get registerCollection => 'ثبت دریافت جدید';
+
+  @override
+  String get enterReceivedAmount => 'مبلغ دریافت‌شده را وارد کنید';
+
+  @override
+  String get add => 'افزودن';
+
+  @override
+  String get settlement => 'تسویه';
+
+  @override
+  String get playerCashOuts => 'تسویه بازیکنان';
+
+  @override
+  String get expenseAllocation => 'تخصیص هزینه';
+
+  @override
+  String get balancesBalanced => 'همه مانده‌ها تراز هستند!';
+
+  @override
+  String balancesTotal(String amount) {
+    return 'جمع: $amount';
+  }
+
+  @override
+  String get finalizeSettlement => 'نهایی کردن تسویه';
+
+  @override
+  String get sessionDetails => 'جزئیات نشست';
+
+  @override
+  String get activityTimeline => 'خط زمانی فعالیت';
+
+  @override
+  String get exportReport => 'خروجی گزارش';
+
+  @override
+  String get totalBuyIns => 'مجموع بای‌این';
+
+  @override
+  String get expenses => 'هزینه‌ها';
+
+  @override
+  String get netResult => 'نتیجه خالص';
+
+  @override
+  String get sessionStarted => 'نشست شروع شد';
+
+  @override
+  String get sessionSettledEvent => 'نشست تسویه شد';
+
+  @override
+  String get sessionCreatedEvent => 'نشست ایجاد شد';
+
+  @override
+  String playerJoined(String name, String amount) {
+    return '$name پیوست ($amount)';
+  }
+
+  @override
+  String playerToppedUp(String name, String amount) {
+    return '$name افزایش داد ($amount)';
+  }
+
+  @override
+  String playerCashedOut(String name, String amount) {
+    return '$name تسویه کرد ($amount)';
+  }
+
+  @override
+  String collectedExpensesEvent(String amount) {
+    return 'دریافت $amount (هزینه‌ها)';
+  }
+
+  @override
+  String coverageEvent(String amount) {
+    return 'پوشش $amount';
+  }
+
+  @override
+  String get collectionPolicy => 'سیاست دریافت';
+
+  @override
+  String get selectBox => 'یک صندوق هزینه انتخاب کنید';
+
+  @override
+  String get editTarget => 'ویرایش هدف';
+
+  @override
+  String get coverage => 'پوشش';
+
+  @override
+  String get funded => 'تأمین‌شده';
+
+  @override
+  String get playersMissingCashOut => 'تسویه یک یا چند بازیکن ثبت نشده است.';
+
+  @override
+  String get tableResidual => 'مانده میز';
+
+  @override
+  String get unallocated => 'تخصیص‌نشده';
+
+  @override
+  String get reviewSession => 'بازبینی نشست';
+
+  @override
+  String get openMenu => 'اقدام‌های نشست';
+
+  @override
+  String endsAt(String time) {
+    return 'پایان در $time';
+  }
+
+  @override
+  String get noActiveSession => 'نشست فعالی وجود ندارد.';
+
+  @override
+  String get selectPlayerFirst => 'ابتدا یک بازیکن انتخاب کنید.';
+
+  @override
+  String get overrideCollection =>
+      'مبلغ از باقی‌مانده هدف بیشتر است. عبور را تأیید می‌کنید؟';
+
+  @override
+  String allocationPercents(String names) {
+    return '$names';
+  }
 }

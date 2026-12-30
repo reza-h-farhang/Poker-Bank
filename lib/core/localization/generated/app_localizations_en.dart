@@ -290,4 +290,316 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get errorGeneric => 'The action could not be completed.';
+
+  @override
+  String get editPlayer => 'Edit player';
+
+  @override
+  String get selectPlayers => 'Select players';
+
+  @override
+  String get selectPlayer => 'Select player';
+
+  @override
+  String get newPlayer => 'New player';
+
+  @override
+  String get boxOwner => 'Box owner';
+
+  @override
+  String get unassigned => 'Unassigned';
+
+  @override
+  String get gameType => 'Game type';
+
+  @override
+  String get limitType => 'Limit type';
+
+  @override
+  String get stageValue => 'Limit value';
+
+  @override
+  String get minutes => 'Minutes';
+
+  @override
+  String get startStage => 'Start stage';
+
+  @override
+  String get stageRunning => 'Stage running';
+
+  @override
+  String get stageTimeUp => 'Stage time is up';
+
+  @override
+  String get stageTimeUpBody =>
+      'The duration for this stage has ended. Mark it complete when play is finished.';
+
+  @override
+  String get remainingTime => 'Time left';
+
+  @override
+  String get nextStage => 'Next stage';
+
+  @override
+  String get finishGame => 'Finish game';
+
+  @override
+  String get playerSetup => 'Player setup';
+
+  @override
+  String get correctAmount => 'Correct amount';
+
+  @override
+  String get addTopUp => 'Add buy-in / top-up';
+
+  @override
+  String get removeFromSession => 'Remove from session';
+
+  @override
+  String get noStages => 'No stages yet.';
+
+  @override
+  String get assignWholeBox => 'Assign whole box';
+
+  @override
+  String get splitAmongPlayers => 'Split among players';
+
+  @override
+  String get quickAmounts => 'Quick amounts';
+
+  @override
+  String get currentStage => 'Current stage';
+
+  @override
+  String get stageNotStarted => 'Not started';
+
+  @override
+  String get editStage => 'Edit stage';
+
+  @override
+  String get removeStage => 'Remove stage';
+
+  @override
+  String get allStagesComplete => 'All stages are complete.';
+
+  @override
+  String get addExistingPlayer => 'Add existing player';
+
+  @override
+  String get noAvailablePlayers => 'No remaining player profiles.';
+
+  @override
+  String get createProfilesFirst =>
+      'Add player profiles first, then select them for this session.';
+
+  @override
+  String get transactions => 'Transactions';
+
+  @override
+  String get tableResult => 'Table result';
+
+  @override
+  String fromBox(String box) {
+    return 'From $box';
+  }
+
+  @override
+  String get settlementNet => 'Settlement net';
+
+  @override
+  String get cashOutTotal => 'Cash-out';
+
+  @override
+  String get stageAlarmBody => 'Time is up for this stage.';
+
+  @override
+  String get hello => 'Hello';
+
+  @override
+  String get helloSubtitle => 'Manage your poker sessions easily';
+
+  @override
+  String get viewSession => 'View Session';
+
+  @override
+  String get recentSessions => 'Recent Sessions';
+
+  @override
+  String get seeAll => 'See All';
+
+  @override
+  String get activeSession => 'Active Session';
+
+  @override
+  String get totalPot => 'Total Pot';
+
+  @override
+  String get houseCollected => 'House Collected';
+
+  @override
+  String get startedAt => 'Started';
+
+  @override
+  String get sessionInfo => 'Session Info';
+
+  @override
+  String minimumBuyIn(String amount) {
+    return 'Minimum buy-in: $amount';
+  }
+
+  @override
+  String get gameStructure => 'Game Structure';
+
+  @override
+  String get expenseBoxes => 'Expense Boxes';
+
+  @override
+  String get edit => 'Edit';
+
+  @override
+  String get createSession => 'Create Session';
+
+  @override
+  String get tabActivity => 'Activity';
+
+  @override
+  String get topUp => 'Top-Up';
+
+  @override
+  String get collectExpenses => 'Collect Expenses';
+
+  @override
+  String get totalTarget => 'Total Target';
+
+  @override
+  String get registerCollection => 'Register New Collection';
+
+  @override
+  String get enterReceivedAmount => 'Enter the received amount';
+
+  @override
+  String get add => 'Add';
+
+  @override
+  String get settlement => 'Settlement';
+
+  @override
+  String get playerCashOuts => 'Player Cash-Outs';
+
+  @override
+  String get expenseAllocation => 'Expense Allocation';
+
+  @override
+  String get balancesBalanced => 'All balances are balanced!';
+
+  @override
+  String balancesTotal(String amount) {
+    return 'Total: $amount';
+  }
+
+  @override
+  String get finalizeSettlement => 'Finalize Settlement';
+
+  @override
+  String get sessionDetails => 'Session Details';
+
+  @override
+  String get activityTimeline => 'Activity Timeline';
+
+  @override
+  String get exportReport => 'Export Report';
+
+  @override
+  String get totalBuyIns => 'Total Buy-ins';
+
+  @override
+  String get expenses => 'Expenses';
+
+  @override
+  String get netResult => 'Net Result';
+
+  @override
+  String get sessionStarted => 'Session started';
+
+  @override
+  String get sessionSettledEvent => 'Session settled';
+
+  @override
+  String get sessionCreatedEvent => 'Session created';
+
+  @override
+  String playerJoined(String name, String amount) {
+    return '$name joined ($amount)';
+  }
+
+  @override
+  String playerToppedUp(String name, String amount) {
+    return '$name topped up ($amount)';
+  }
+
+  @override
+  String playerCashedOut(String name, String amount) {
+    return '$name cashed out ($amount)';
+  }
+
+  @override
+  String collectedExpensesEvent(String amount) {
+    return 'Collected $amount (Expenses)';
+  }
+
+  @override
+  String coverageEvent(String amount) {
+    return 'Coverage $amount';
+  }
+
+  @override
+  String get collectionPolicy => 'Collection policy';
+
+  @override
+  String get selectBox => 'Select an expense box';
+
+  @override
+  String get editTarget => 'Edit target';
+
+  @override
+  String get coverage => 'Coverage';
+
+  @override
+  String get funded => 'Funded';
+
+  @override
+  String get playersMissingCashOut =>
+      'Cash-out is missing for one or more players.';
+
+  @override
+  String get tableResidual => 'Table residual';
+
+  @override
+  String get unallocated => 'Unallocated';
+
+  @override
+  String get reviewSession => 'Review session';
+
+  @override
+  String get openMenu => 'Session actions';
+
+  @override
+  String endsAt(String time) {
+    return 'Ends at $time';
+  }
+
+  @override
+  String get noActiveSession => 'No active session.';
+
+  @override
+  String get selectPlayerFirst => 'Select a player first.';
+
+  @override
+  String get overrideCollection =>
+      'Amount exceeds the remaining target. Confirm override?';
+
+  @override
+  String allocationPercents(String names) {
+    return '$names';
+  }
 }

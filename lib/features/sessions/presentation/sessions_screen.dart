@@ -3,9 +3,10 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../../app/providers.dart';
 import '../../../core/localization/generated/app_localizations.dart';
-import '../../../shared/ui.dart';
+import '../../../shared/app_widgets.dart';
+import '../../../shared/session_display.dart';
+import '../../dashboard/presentation/home_screen.dart';
 import 'create_session_screen.dart';
-import 'session_screen.dart';
 
 class SessionsScreen extends ConsumerWidget {
   const SessionsScreen({super.key});
@@ -13,7 +14,7 @@ class SessionsScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
-    final sessions = ref.watch(sessionsProvider);
+    final snapshots = ref.watch(sessionSnapshotsProvider);
     return Scaffold(
       appBar: AppBar(title: Text(l10n.navSessions)),
       floatingActionButton: FloatingActionButton(
@@ -22,26 +23,24 @@ class SessionsScreen extends ConsumerWidget {
         ),
         child: const Icon(Icons.add),
       ),
-      body: sessions.when(
+      body: snapshots.when(
         data: (items) {
-          if (items.isEmpty) return Center(child: Text(l10n.sessionsEmpty));
+          if (items.isEmpty) {
+            return EmptyState(
+              icon: Icons.view_list_outlined,
+              message: l10n.sessionsEmpty,
+            );
+          }
+          final sessions = [for (final item in items) item.session];
           return ListView.separated(
             padding: const EdgeInsets.all(16),
             itemCount: items.length,
             separatorBuilder: (_, _) => const SizedBox(height: 8),
             itemBuilder: (context, index) {
-              final session = items[index];
-              return Card(
-                child: ListTile(
-                  title: Text(session.title ?? session.id),
-                  subtitle: Text(statusLabel(l10n, session.status)),
-                  trailing: Text(moneyText(context, session.buyInUnit)),
-                  onTap: () => Navigator.of(context).push(
-                    MaterialPageRoute<void>(
-                      builder: (_) => SessionScreen(sessionId: session.id),
-                    ),
-                  ),
-                ),
+              final snapshot = items[index];
+              return SessionSummaryTile(
+                snapshot: snapshot,
+                code: sessionDisplayCode(snapshot.session, sessions),
               );
             },
           );

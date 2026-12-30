@@ -61,5 +61,14 @@ void main() {
       'PRAGMA table_info(sessions)',
     );
     expect(columns.map((row) => row['name']), contains('notes'));
+
+    final stageColumns = await upgraded.database.rawQuery(
+      'PRAGMA table_info(stages)',
+    );
+    expect(stageColumns.map((row) => row['name']), contains('started_at'));
+    final boxColumns = await upgraded.database.rawQuery(
+      'PRAGMA table_info(expense_boxes)',
+    );
+    expect(boxColumns.map((row) => row['name']), contains('owner_player_id'));
   });
 }

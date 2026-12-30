@@ -19,9 +19,17 @@ final class PlayerTotals {
   final Money expenseAdjustment;
   final Money net;
 
-  PlayerResultStatus get status {
-    if (net.isPositive) return PlayerResultStatus.winner;
-    if (net.isNegative) return PlayerResultStatus.loser;
+  /// Settlement net, including expense-box credits.
+  PlayerResultStatus get status => _statusFor(net);
+
+  /// Table result from cash-out minus buy-ins, before box credits.
+  Money get tableNet => cashOut - invested;
+
+  PlayerResultStatus get tableStatus => _statusFor(tableNet);
+
+  static PlayerResultStatus _statusFor(Money amount) {
+    if (amount.isPositive) return PlayerResultStatus.winner;
+    if (amount.isNegative) return PlayerResultStatus.loser;
     return PlayerResultStatus.even;
   }
 }

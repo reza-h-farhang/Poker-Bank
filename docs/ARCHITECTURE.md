@@ -24,6 +24,6 @@ sum(PlayerNet) - Coverage == 0
 
 ## Persistence
 
-Schema version 3 adds players, stages, expense boxes, ledger, allocations, audit events, and settlement versions. Migrations are additive.
+Schema version 3 adds players, stages, expense boxes, ledger, allocations, audit events, and settlement versions. Version 4 adds stage start times and expense-box owners. Migrations are additive.
 
 Backup writes a versioned `.pbank` ZIP containing the SQLite file, manifest, and checksum. Restore validates the archive, writes a pre-restore copy, then replaces the live database.

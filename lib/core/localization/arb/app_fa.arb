@@ -92,5 +92,154 @@
   "referenceFee": "کارمزد مرجع",
   "reverse": "برگشت",
   "schemaVersionLabel": "نسخه طرح پایگاه داده",
-  "errorGeneric": "انجام این کار ممکن نشد."
+  "errorGeneric": "انجام این کار ممکن نشد.",
+  "editPlayer": "ویرایش بازیکن",
+  "selectPlayers": "انتخاب بازیکنان",
+  "selectPlayer": "انتخاب بازیکن",
+  "newPlayer": "بازیکن جدید",
+  "boxOwner": "مالک صندوق",
+  "unassigned": "تعیین‌نشده",
+  "gameType": "نوع بازی",
+  "limitType": "نوع محدودیت",
+  "stageValue": "مقدار محدودیت",
+  "minutes": "دقیقه",
+  "startStage": "شروع مرحله",
+  "stageRunning": "مرحله در حال اجرا",
+  "stageTimeUp": "زمان مرحله تمام شد",
+  "stageTimeUpBody": "مدت این مرحله به پایان رسید. پس از اتمام بازی، آن را کامل علامت بزنید.",
+  "remainingTime": "زمان باقی‌مانده",
+  "nextStage": "مرحله بعد",
+  "finishGame": "پایان بازی",
+  "playerSetup": "تنظیم بازیکن",
+  "correctAmount": "اصلاح مبلغ",
+  "addTopUp": "افزودن بای‌این / افزایش",
+  "removeFromSession": "حذف از نشست",
+  "noStages": "هنوز مرحله‌ای ثبت نشده است.",
+  "assignWholeBox": "تخصیص کل صندوق",
+  "splitAmongPlayers": "تقسیم بین بازیکنان",
+  "quickAmounts": "مبالغ سریع",
+  "currentStage": "مرحله فعلی",
+  "stageNotStarted": "شروع نشده",
+  "editStage": "ویرایش مرحله",
+  "removeStage": "حذف مرحله",
+  "allStagesComplete": "همه مراحل تمام شده‌اند.",
+  "addExistingPlayer": "افزودن بازیکن موجود",
+  "noAvailablePlayers": "پروفایل بازیکن باقی‌مانده‌ای نیست.",
+  "createProfilesFirst": "ابتدا پروفایل بازیکن بسازید، بعد آن‌ها را برای این نشست انتخاب کنید.",
+  "transactions": "تراکنش‌ها",
+  "tableResult": "نتیجه میز",
+  "fromBox": "از صندوق {box}",
+  "@fromBox": {
+    "placeholders": {
+      "box": { "type": "String" }
+    }
+  },
+  "settlementNet": "خالص تسویه",
+  "cashOutTotal": "تسویه",
+  "stageAlarmBody": "زمان این مرحله تمام شد.",
+  "hello": "سلام",
+  "helloSubtitle": "نشست‌های پوکر را به‌سادگی مدیریت کنید",
+  "viewSession": "مشاهده نشست",
+  "recentSessions": "نشست‌های اخیر",
+  "seeAll": "همه",
+  "activeSession": "نشست فعال",
+  "totalPot": "مجموع میز",
+  "houseCollected": "دریافت خانه",
+  "startedAt": "شروع",
+  "sessionInfo": "اطلاعات نشست",
+  "minimumBuyIn": "حداقل بای‌این: {amount}",
+  "@minimumBuyIn": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "gameStructure": "ساختار بازی",
+  "expenseBoxes": "صندوق‌های هزینه",
+  "edit": "ویرایش",
+  "createSession": "ایجاد نشست",
+  "tabActivity": "فعالیت",
+  "topUp": "افزایش",
+  "collectExpenses": "دریافت هزینه‌ها",
+  "totalTarget": "هدف کل",
+  "registerCollection": "ثبت دریافت جدید",
+  "enterReceivedAmount": "مبلغ دریافت‌شده را وارد کنید",
+  "add": "افزودن",
+  "settlement": "تسویه",
+  "playerCashOuts": "تسویه بازیکنان",
+  "expenseAllocation": "تخصیص هزینه",
+  "balancesBalanced": "همه مانده‌ها تراز هستند!",
+  "balancesTotal": "جمع: {amount}",
+  "@balancesTotal": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "finalizeSettlement": "نهایی کردن تسویه",
+  "sessionDetails": "جزئیات نشست",
+  "activityTimeline": "خط زمانی فعالیت",
+  "exportReport": "خروجی گزارش",
+  "totalBuyIns": "مجموع بای‌این",
+  "expenses": "هزینه‌ها",
+  "netResult": "نتیجه خالص",
+  "sessionStarted": "نشست شروع شد",
+  "sessionSettledEvent": "نشست تسویه شد",
+  "sessionCreatedEvent": "نشست ایجاد شد",
+  "playerJoined": "{name} پیوست ({amount})",
+  "@playerJoined": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "playerToppedUp": "{name} افزایش داد ({amount})",
+  "@playerToppedUp": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "playerCashedOut": "{name} تسویه کرد ({amount})",
+  "@playerCashedOut": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "collectedExpensesEvent": "دریافت {amount} (هزینه‌ها)",
+  "@collectedExpensesEvent": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "coverageEvent": "پوشش {amount}",
+  "@coverageEvent": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "collectionPolicy": "سیاست دریافت",
+  "selectBox": "یک صندوق هزینه انتخاب کنید",
+  "editTarget": "ویرایش هدف",
+  "coverage": "پوشش",
+  "funded": "تأمین‌شده",
+  "playersMissingCashOut": "تسویه یک یا چند بازیکن ثبت نشده است.",
+  "tableResidual": "مانده میز",
+  "unallocated": "تخصیص‌نشده",
+  "reviewSession": "بازبینی نشست",
+  "openMenu": "اقدام‌های نشست",
+  "endsAt": "پایان در {time}",
+  "@endsAt": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "noActiveSession": "نشست فعالی وجود ندارد.",
+  "selectPlayerFirst": "ابتدا یک بازیکن انتخاب کنید.",
+  "overrideCollection": "مبلغ از باقی‌مانده هدف بیشتر است. عبور را تأیید می‌کنید؟",
+  "allocationPercents": "{names}",
+  "@allocationPercents": {
+    "placeholders": {
+      "names": { "type": "String" }
+    }
+  }
 }

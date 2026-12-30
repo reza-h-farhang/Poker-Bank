@@ -92,5 +92,154 @@
   "referenceFee": "Reference fee",
   "reverse": "Reverse",
   "schemaVersionLabel": "Schema version",
-  "errorGeneric": "The action could not be completed."
+  "errorGeneric": "The action could not be completed.",
+  "editPlayer": "Edit player",
+  "selectPlayers": "Select players",
+  "selectPlayer": "Select player",
+  "newPlayer": "New player",
+  "boxOwner": "Box owner",
+  "unassigned": "Unassigned",
+  "gameType": "Game type",
+  "limitType": "Limit type",
+  "stageValue": "Limit value",
+  "minutes": "Minutes",
+  "startStage": "Start stage",
+  "stageRunning": "Stage running",
+  "stageTimeUp": "Stage time is up",
+  "stageTimeUpBody": "The duration for this stage has ended. Mark it complete when play is finished.",
+  "remainingTime": "Time left",
+  "nextStage": "Next stage",
+  "finishGame": "Finish game",
+  "playerSetup": "Player setup",
+  "correctAmount": "Correct amount",
+  "addTopUp": "Add buy-in / top-up",
+  "removeFromSession": "Remove from session",
+  "noStages": "No stages yet.",
+  "assignWholeBox": "Assign whole box",
+  "splitAmongPlayers": "Split among players",
+  "quickAmounts": "Quick amounts",
+  "currentStage": "Current stage",
+  "stageNotStarted": "Not started",
+  "editStage": "Edit stage",
+  "removeStage": "Remove stage",
+  "allStagesComplete": "All stages are complete.",
+  "addExistingPlayer": "Add existing player",
+  "noAvailablePlayers": "No remaining player profiles.",
+  "createProfilesFirst": "Add player profiles first, then select them for this session.",
+  "transactions": "Transactions",
+  "tableResult": "Table result",
+  "fromBox": "From {box}",
+  "@fromBox": {
+    "placeholders": {
+      "box": { "type": "String" }
+    }
+  },
+  "settlementNet": "Settlement net",
+  "cashOutTotal": "Cash-out",
+  "stageAlarmBody": "Time is up for this stage.",
+  "hello": "Hello",
+  "helloSubtitle": "Manage your poker sessions easily",
+  "viewSession": "View Session",
+  "recentSessions": "Recent Sessions",
+  "seeAll": "See All",
+  "activeSession": "Active Session",
+  "totalPot": "Total Pot",
+  "houseCollected": "House Collected",
+  "startedAt": "Started",
+  "sessionInfo": "Session Info",
+  "minimumBuyIn": "Minimum buy-in: {amount}",
+  "@minimumBuyIn": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "gameStructure": "Game Structure",
+  "expenseBoxes": "Expense Boxes",
+  "edit": "Edit",
+  "createSession": "Create Session",
+  "tabActivity": "Activity",
+  "topUp": "Top-Up",
+  "collectExpenses": "Collect Expenses",
+  "totalTarget": "Total Target",
+  "registerCollection": "Register New Collection",
+  "enterReceivedAmount": "Enter the received amount",
+  "add": "Add",
+  "settlement": "Settlement",
+  "playerCashOuts": "Player Cash-Outs",
+  "expenseAllocation": "Expense Allocation",
+  "balancesBalanced": "All balances are balanced!",
+  "balancesTotal": "Total: {amount}",
+  "@balancesTotal": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "finalizeSettlement": "Finalize Settlement",
+  "sessionDetails": "Session Details",
+  "activityTimeline": "Activity Timeline",
+  "exportReport": "Export Report",
+  "totalBuyIns": "Total Buy-ins",
+  "expenses": "Expenses",
+  "netResult": "Net Result",
+  "sessionStarted": "Session started",
+  "sessionSettledEvent": "Session settled",
+  "sessionCreatedEvent": "Session created",
+  "playerJoined": "{name} joined ({amount})",
+  "@playerJoined": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "playerToppedUp": "{name} topped up ({amount})",
+  "@playerToppedUp": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "playerCashedOut": "{name} cashed out ({amount})",
+  "@playerCashedOut": {
+    "placeholders": {
+      "name": { "type": "String" },
+      "amount": { "type": "String" }
+    }
+  },
+  "collectedExpensesEvent": "Collected {amount} (Expenses)",
+  "@collectedExpensesEvent": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "coverageEvent": "Coverage {amount}",
+  "@coverageEvent": {
+    "placeholders": {
+      "amount": { "type": "String" }
+    }
+  },
+  "collectionPolicy": "Collection policy",
+  "selectBox": "Select an expense box",
+  "editTarget": "Edit target",
+  "coverage": "Coverage",
+  "funded": "Funded",
+  "playersMissingCashOut": "Cash-out is missing for one or more players.",
+  "tableResidual": "Table residual",
+  "unallocated": "Unallocated",
+  "reviewSession": "Review session",
+  "openMenu": "Session actions",
+  "endsAt": "Ends at {time}",
+  "@endsAt": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "noActiveSession": "No active session.",
+  "selectPlayerFirst": "Select a player first.",
+  "overrideCollection": "Amount exceeds the remaining target. Confirm override?",
+  "allocationPercents": "{names}",
+  "@allocationPercents": {
+    "placeholders": {
+      "names": { "type": "String" }
+    }
+  }
 }

@@ -5,6 +5,7 @@ import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import '../core/database/app_database.dart';
 import '../core/database/database_holder.dart';
 import '../core/database/database_paths.dart';
+import '../core/notifications/stage_alarm.dart';
 import 'poker_bank_app.dart';
 import 'providers.dart';
 
@@ -12,6 +13,7 @@ import 'providers.dart';
 Future<void> bootstrap() async {
   WidgetsFlutterBinding.ensureInitialized();
   initializeSqlite();
+  await StageAlarm.instance.initialize();
   try {
     final path = await resolvePokerBankDatabasePath();
     final database = await AppDatabase.open(

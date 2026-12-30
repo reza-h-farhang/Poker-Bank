@@ -30,7 +30,7 @@ void main() {
         title: 'Friday',
         buyInUnit: 500000,
         playerNames: const ['Ali', 'Sara'],
-        boxes: const [(name: 'Venue', target: 200000)],
+        boxes: const [(name: 'Venue', target: 200000, ownerPlayerId: null)],
       );
       await bank.startSession(session.id);
       var snapshot = await bank.load(session.id);

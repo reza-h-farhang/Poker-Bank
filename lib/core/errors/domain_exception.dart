@@ -24,6 +24,8 @@ enum DomainErrorCode {
   invalidSplit,
   backupInvalid,
   missingCashOut,
+  duplicatePlayer,
+  invalidStage,
 }
 
 /// A violation of a domain rule.
